@@ -5,7 +5,6 @@ plugins {
 
 val jetbrainsAnnotationsVersion = project.property("jetbrainsAnnotationsVersion") as String
 val lombokVersion = project.property("lombokVersion") as String
-val snakeYamlVersion = project.property("snakeYamlVersion") as String
 val hikariCpVersion = project.property("hikariCpVersion") as String
 val xseriesVersion = project.property("xseriesVersion") as String
 val vaultApiVersion = project.property("vaultApiVersion") as String
@@ -47,7 +46,6 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:${lombokVersion}")
     compileOnly("org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT")
 
-    compileOnly("org.yaml:snakeyaml:${snakeYamlVersion}")
     compileOnly("com.zaxxer:HikariCP:${hikariCpVersion}")
     compileOnly("com.github.cryptomorin:XSeries:${xseriesVersion}")
     //compileOnly("dev.triumphteam:triumph-gui:${triumphGuiVersion}")
