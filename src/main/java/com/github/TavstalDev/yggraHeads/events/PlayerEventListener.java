@@ -12,7 +12,6 @@ import com.github.TavstalDev.yggraLib.api.logger.YggraLogger;
 import com.github.TavstalDev.yggraLib.api.scheduler.IScheduler;
 import com.github.TavstalDev.yggraLib.api.scheduler.YggraTask;
 import com.github.TavstalDev.yggraLib.bukkit.gui.IGuiService;
-import lombok.extern.slf4j.Slf4j;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -28,7 +27,6 @@ import java.util.*;
 /**
  * Bukkit event listener handling player cache lifecycle and GUI search input flow.
  */
-@Slf4j
 @SuppressWarnings("unused")
 public class PlayerEventListener implements Listener
 {
