@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) where applicable.
 
+## [1.2.3] - 2026-12-10
+
+### Changed
+- Updated yggraLib to 0.1.3.
+- Updated the GitHub Actions workflow to publish stable releases instead of pre-releases.
+
 ## [1.2.2] - 2026-12-09
 
 ### Changed
@@ -66,6 +72,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the heads menu plugin with GUI support for browsing and obtaining decorative/custom heads.
 
+[1.2.3]: https://github.com/TavstalDev/yggraHeads/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/TavstalDev/yggraHeads/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/TavstalDev/yggraHeads/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/TavstalDev/yggraHeads/compare/v1.1.1...v1.2.0
