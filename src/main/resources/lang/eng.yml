@@ -16,7 +16,7 @@ commands:
     invalid-arguments: "%prefix% &cInvalid arguments."
   help:
     desc: "Shows information about the commands."
-    title: "&8&m         &r &bOpen&3Heads &7Help &8&m    &r &7Page &3%current_page%&7/&3%max_page% &8&m         &r"
+    title: "&8&m         &r &bYggra&3Heads &7Help &8&m    &r &7Page &3%current_page%&7/&3%max_page% &8&m         &r"
     info: |-
       &r
       &r  &c&l[]&r &8- &7Required,    &e&l<>&r &8- &7Optional
@@ -112,4 +112,4 @@ sign:
 
 
 # DO NOT TOUCH THIS. This helps to handle config related changes after updates.
-file-version: 1
+file-version: 2

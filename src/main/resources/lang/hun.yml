@@ -1,0 +1,114 @@
+general:
+  currency:
+    singular: "Érme"
+    plural: "Érmék"
+  no-permission: "%prefix% &cNincs jogosultságod ehhez."
+  player-not-found: "%prefix% &cNem sikerült megtalálni a(z) '&e%player%&c' játékost."
+  not-enough-money: "%prefix% &cNincs elég pénzed ennek a fejnek a megvásárlásához."
+  bought-head: "%prefix% &aMegvásároltad a &e%head%&a fejet &e%price% %currency_plural%&a-ért."
+  received-head: "%prefix% &aMegkaptad a &e%head%&a fejet."
+commands:
+  console-caller: "%prefix% &cEzt a parancsot csak játékos használhatja."
+  unknown-error: "%prefix% &cIsmeretlen hiba történt. Kérlek, jelentsd."
+  common:
+    invalid-page: "%prefix% &cÉrvénytelen oldalszám."
+    invalid-arguments: "%prefix% &cÉrvénytelen argumentumok."
+  help:
+    desc: "Információkat jelenít meg a parancsokról."
+    title: "&8&m         &r &bYggra&3Heads &7Súgó &8&m    &r &7Oldal &3%current_page%&7/&3%max_page% &8&m         &r"
+    info: |-
+      &r
+      &r  &c&l[]&r &8- &7Kötelező,    &e&l<>&r &8- &7Opcionális
+      &r
+    line: "&r  &b/%command% %subcommand%&3%syntax% &8- &7%description%"
+    bottom: |-
+      &r
+      &8&m                        &r %previous_btn%&3%current_page%&7/&3%max_page%%next_btn% &8&m                        &r
+    prev-btn: "&b<< "
+    next-btn: " &b>>"
+  version:
+    desc: "Megjeleníti a plugin verzióját."
+    current: "%prefix% &aA YggraHeads '&3%version%&a' verzióját használod."
+    up-to-date: "%prefix% &aA YggraHeads naprakész."
+    outdated: "%prefix% &cA YggraHeads elavult. Innen letöltheted: &e%link%"
+    exception: "%prefix% &cVáratlan hiba történt a verzió ellenőrzése közben."
+  reload:
+    desc: "Újratölti a plugin konfigurációját és az üzeneteket."
+    done: "%prefix% &aA plugin újratöltve."
+  gui:
+    desc: "Megnyitja a fejek GUI-ját."
+categories:
+  alphabet:
+    name: "Ábécé"
+    description: "Az ábécé betűi."
+  animals:
+    name: "Állatok"
+    description: "Különféle állatok."
+  blocks:
+    name: "Blokkok"
+    description: "Játékbeli blokkok."
+  decoration:
+    name: "Dekoráció"
+    description: "Díszítő blokkok."
+  food:
+    name: "Ételek"
+    description: "Különféle ételek és italok."
+  humanoids:
+    name: "Humanoidok"
+    description: "Humanoid lények."
+  humans:
+    name: "Emberek"
+    description: "Emberi karakterek."
+  misc:
+    name: "Egyéb"
+    description: "Különféle tárgyak."
+  mobs:
+    name: "Lények"
+    description: "Ellenséges és barátságos lények."
+  plants:
+    name: "Növények"
+    description: "Különféle növények."
+gui:
+  main-title: "&4> &1Fejek menü"
+  category-title: "&4> &1%category% fejek"
+  search-title: "&4> Keresés: &1%search%"
+  favorite-title: "&4> &1Kedvencek"
+  search-start: "%prefix% &7Írd be a keresett fej nevét, vagy írd be, hogy '&ccancel&7' a kilépéshez."
+  common:
+    cancel: "&cMégse"
+    confirm: "&aMegerősítés"
+    close: "&cBezárás"
+    back: "&cVissza"
+    previous-page: "&7Előző oldal"
+    next-page: "&7Következő oldal"
+    current-page: "&7Oldal: &f%page%"
+    search: "&6Keresés"
+    favorites: "&eKedvencek"
+    free: "&aingyenes"
+  head:
+    name: "&c> &e%head%%favorite%"
+    lore:
+    - "&8%category%"
+    - "&c> &eBal kattintás a megszerzéshez."
+    - "&c> &eJobb kattintás a %favorite%."
+  category:
+    name: "&c> &e%category%"
+    lore:
+    - "&7Darabszám: &f%count%"
+    - "&7Ár: &f%price% &7%currency_plural%"
+    - ""
+    - "&c> &eKattints a megnyitáshoz."
+  favorite:
+    add: "kedvencekhez adáshoz"
+    remove: "kedvencek közül eltávolításhoz"
+    yes-text: " &4❤"
+    no-text: ""
+sign:
+  menu:
+    top-line: "&b&m---------------"
+    middle-line: "&aKeresés:"
+    bottom-line: "&b&m---------------"
+
+
+# DO NOT TOUCH THIS. This helps to handle config related changes after updates.
+file-version: 2
