@@ -44,17 +44,29 @@ public class StorageConfig {
      */
     public StorageConfig(YggraConfig parent) {
         type = parent.resolveGet("storage.db.type", "sqlite");
+        parent.resolveComments("storage.db.type", "Database type identifier (e.g. sqlite, mysql, mariadb, postgres).");
         context = parent.resolveGet("storage.db.context", "survival");
+        parent.resolveComments("storage.db.context", "Storage context identifier used by the plugin/runtime.");
         host = parent.resolveGet("storage.db.host", "localhost");
+        parent.resolveComments("storage.db.host", "Database host.");
         port = parent.resolveGet("storage.db.port", 3306);
+        parent.resolveComments("storage.db.port", "Database port.");
         database = parent.resolveGet("storage.db.database", "minecraft");
+        parent.resolveComments("storage.db.database", "Database name/schema.");
         username = parent.resolveGet("storage.db.username", "root");
+        parent.resolveComments("storage.db.username", "Database username.");
         password = parent.resolveGet("storage.db.password", "ascent");
+        parent.resolveComments("storage.db.password", "Database password.");
         tablePrefix = parent.resolveGet("storage.db.table-prefix", "yh_");
+        parent.resolveComments("storage.db.table-prefix", "Prefix applied to database table names.");
         autoClean = parent.resolveGet("storage.db.auto-clean-interval", 3600);
+        parent.resolveComments("storage.db.auto-clean-interval", "Automatic cleanup interval (seconds), as configured.");
         pool = parent.resolveGet("storage.db.pool-settings.maximum-pool-size", 10);
+        parent.resolveComments("storage.db.pool-settings.maximum-pool-size", "Maximum connection pool size.");
         maxLifeTime = parent.resolveGet("storage.db.pool-settings.maximum-lifetime", 1800000);
+        parent.resolveComments("storage.db.pool-settings.maximum-lifetime", "Maximum connection lifetime in milliseconds.");
         connectionTimeout = parent.resolveGet("storage.db.pool-settings.connection-timeout", 5000);
+        parent.resolveComments("storage.db.pool-settings.connection-timeout", "Connection timeout in milliseconds.");
         redis = new RedisConfig(parent);
     }
 

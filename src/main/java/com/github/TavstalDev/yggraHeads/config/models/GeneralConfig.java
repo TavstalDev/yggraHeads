@@ -28,11 +28,17 @@ public class GeneralConfig {
      */
     public GeneralConfig(YggraConfig parent) {
         locale = parent.resolveGet("general.locale", "eng");
+        parent.resolveComments("general.locale", "Default locale identifier used by the plugin.");
         usePlayerLocale = parent.resolveGet("general.use-player-locale", true);
+        parent.resolveComments("general.use-player-locale", "Whether player-specific locales should be used when available.");
         checkForUpdates = parent.resolveGet("general.check-updates", true);
+        parent.resolveComments("general.check-updates", "Whether update checks are enabled on startup.");
         debug = parent.resolveGet("general.debug-mode", false);
+        parent.resolveComments("general.debug-mode", "Whether debug logging is enabled.");
         prefix = parent.resolveGet("general.prefix", "&bYggra&3Heads &8»&7");
+        parent.resolveComments("general.prefix", "Message prefix used by plugin messages.");
         useEconomy = parent.resolveGet("general.use-economy", false);
+        parent.resolveComments("general.use-economy", "Whether Vault economy integration is enabled.");
     }
 
     /**
