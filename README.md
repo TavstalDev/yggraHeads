@@ -1,10 +1,12 @@
 # yggraHeads
 
-![Release (latest by date)](https://img.shields.io/github/v/release/TavstalDev/yggraHeads?style=plastic-square)
-![Workflow Status](https://img.shields.io/github/actions/workflow/status/TavstalDev/yggraHeads/release.yml?branch=stable&label=build&style=plastic-square)
-![License](https://img.shields.io/github/license/TavstalDev/yggraHeads?style=plastic-square)
+![Workflow](https://img.shields.io/github/actions/workflow/status/TavstalDev/yggraHeads/release.yml?branch=stable&label=build&style=plastic-square)
+![CodeFactor](https://www.codefactor.io/repository/github/TavstalDev/yggraHeads/badge)
+![Release](https://img.shields.io/github/v/release/TavstalDev/yggraHeads?style=plastic-square)
 ![Downloads](https://img.shields.io/github/downloads/TavstalDev/yggraHeads/total?style=plastic-square)
 ![Issues](https://img.shields.io/github/issues/TavstalDev/yggraHeads?style=plastic-square)
+![Code Size](https://img.shields.io/github/languages/code-size/TavstalDev/yggraHeads)
+![License](https://img.shields.io/github/license/TavstalDev/yggraHeads)
 
 **YggraHeads** is a **free and open-source** decorative heads plugin for Minecraft servers. It provides a **graphical user interface (GUI)** for browsing and obtaining custom player heads, with category-based navigation, search, favorites, and optional economy support.
 
